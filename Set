@@ -1,0 +1,42 @@
+#Activity 1: Remove Duplicates
+#Convert to set and print unique values
+numbers = [1, 2, 2, 3, 4, 4, 5]
+numbers = set(numbers)
+print(numbers)
+print()
+
+#Activity 2: Add and Remove
+#Add "orange"
+#Remove "banana"
+fruits = {"apple", "banana"}
+fruits.add("orange")        
+fruits.remove("banana") 
+print(fruits)
+print()
+
+#Activity 3: Set Operations
+# Find:
+# union
+A = {1, 2, 3}
+B = {3, 4, 5}
+C = A | B
+print(C)
+# intersection
+A = {1, 2, 3}
+B = {3, 4, 5}
+C = A & B
+print(C)
+print()
+
+#Activity 4 (Challenge):Common Students
+#Task:Find students in BOTH classes
+#Given:   
+classA = {"John", "Ana", "Mark"}
+classB = {"Ana", "Mark", "Liza"}
+classC = classA & classB
+print(classC)
+#Find ALL students
+classA = {"John", "Ana", "Mark"}
+classB = {"Ana", "Mark", "Liza"}
+classC = classA | classB
+print(classC)
